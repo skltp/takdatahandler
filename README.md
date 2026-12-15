@@ -9,9 +9,9 @@ Projektet består av tre delar.
 
 ## Java och byggning
 
-Biblioteket kompileras med Java 17 som målversion och kan därmed användas av
-applikationer som kör Java 17 eller senare, inklusive Java 25. Bygg och kör
-testerna med Java 25 genom att ställa in `JAVA_HOME` till en JDK 25 och köra:
+Biblioteket kompileras med Java 25 som målversion och kräver därför Java 25
+eller senare. Bygg och kör testerna genom att ställa in `JAVA_HOME` till en
+JDK 25 och köra:
 
 ```shell
 mvn clean verify -Ptest-coverage
@@ -23,4 +23,6 @@ Projektet använder Spring Framework 7.1.0, samma version som hanteras av
 Spring Boot 4.2.0. Konsumerande applikationer kan själva styra
 Spring-versionerna genom sin egen dependency management och bör testa
 kompatibiliteten med TAK- och HSA-cache samt sina SOAP-integrationer.
-TAK-cache 3.1.0-SNAPSHOT behöver finnas tillgänglig i Maven-repot vid byggning.
+TAK-cache 3.1.0-SNAPSHOT och HSA-cache 1.5.0-SNAPSHOT behöver finnas
+tillgängliga i Maven-repot vid byggning. HSA-cache kan installeras lokalt
+från sin utvecklingsgren med `mvn install` tills versionen har publicerats.

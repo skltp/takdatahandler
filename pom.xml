@@ -36,7 +36,7 @@
 
   <properties>
     <!-- Project -->
-    <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.release>25</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <argLine/>
 
@@ -46,7 +46,7 @@
     <maven-surefire-plugin.version>3.5.6</maven-surefire-plugin.version> <!-- MAY 2026 -->
 
     <!-- Dependencies -->
-    <hsacache.version>1.4.3</hsacache.version> <!-- SEP 2026 -->
+    <hsacache.version>1.5.0-SNAPSHOT</hsacache.version>
     <takcache.version>3.1.0-SNAPSHOT</takcache.version>
     <spring-framework.version>7.1.0</spring-framework.version>
 
