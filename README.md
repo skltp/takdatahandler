@@ -18,3 +18,9 @@ mvn clean verify -Ptest-coverage
 ```
 
 Jenkins är konfigurerad att använda JDK 25 enligt `Jenkins.properties`.
+
+Projektet använder Spring Framework 7.1.0, samma version som hanteras av
+Spring Boot 4.2.0. Konsumerande applikationer kan själva styra
+Spring-versionerna genom sin egen dependency management och bör testa
+kompatibiliteten med TAK- och HSA-cache samt sina SOAP-integrationer.
+TAK-cache 3.1.0-SNAPSHOT behöver finnas tillgänglig i Maven-repot vid byggning.
