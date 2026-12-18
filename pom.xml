@@ -42,19 +42,13 @@
 
     <!-- TODO: REGULARLY CHECK CURRENTNESS OF DEPS -#- DEPENDENCY CURRENTNESS LAST CHECKED: SEP 2026. -->
 
-    <!-- Plugins -->
-    <maven-surefire-plugin.version>3.5.6</maven-surefire-plugin.version> <!-- MAY 2026 -->
-
     <!-- Dependencies -->
     <hsacache.version>1.5.0</hsacache.version>
     <takcache.version>3.1.0</takcache.version>
-    <spring-framework.version>7.1.0</spring-framework.version>
+    <spring.boot-version>4.2.0</spring.boot-version>
 
     <!-- Test dependencies -->
-    <log4j.version>2.26.1</log4j.version> <!-- JUL 2026 -->
-    <jacoco.plugin.version>0.8.15</jacoco.plugin.version> <!-- JUN 2025. Latest as of SEP 2026. -->
-    <junit.jupiter.version>5.14.4</junit.jupiter.version> <!-- APR 2026 -->
-    <mockito.version>5.23.0</mockito.version> <!-- MAR 2026 -->
+    <jacoco.plugin.version>0.8.16</jacoco.plugin.version> <!-- JUN 2025. Latest as of SEP 2026. -->
   </properties>
 
   <dependencyManagement>
@@ -71,32 +65,13 @@
       </dependency>
 
       <dependency>
-        <groupId>org.springframework</groupId>
-        <artifactId>spring-framework-bom</artifactId>
-        <version>${spring-framework.version}</version>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-dependencies</artifactId>
+        <version>${spring.boot-version}</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
-      <dependency>
-        <groupId>org.junit</groupId>
-        <artifactId>junit-bom</artifactId>
-        <version>${junit.jupiter.version}</version>
-        <type>pom</type>
-        <scope>import</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.logging.log4j</groupId>
-        <artifactId>log4j-bom</artifactId>
-        <version>${log4j.version}</version>
-        <type>pom</type>
-        <scope>import</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.mockito</groupId>
-        <artifactId>mockito-core</artifactId>
-        <version>${mockito.version}</version>
-        <scope>test</scope>
-      </dependency>
+
     </dependencies>
   </dependencyManagement>
 
@@ -148,7 +123,6 @@
       </plugin>
       <plugin>
         <artifactId>maven-failsafe-plugin</artifactId>
-        <version>${maven-surefire-plugin.version}</version>
         <executions>
           <execution>
             <goals>
@@ -163,7 +137,6 @@
       </plugin>
       <plugin>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>${maven-surefire-plugin.version}</version>
         <configuration>
           <argLine>@{argLine} -XX:+EnableDynamicAgentLoading</argLine>
         </configuration>
