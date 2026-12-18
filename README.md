@@ -23,6 +23,5 @@ Projektet använder Spring Framework 7.1.0, samma version som hanteras av
 Spring Boot 4.2.0. Konsumerande applikationer kan själva styra
 Spring-versionerna genom sin egen dependency management och bör testa
 kompatibiliteten med TAK- och HSA-cache samt sina SOAP-integrationer.
-TAK-cache 3.1.0 och HSA-cache 1.5.0-SNAPSHOT behöver finnas
-tillgängliga i Maven-repot vid byggning. HSA-cache kan installeras lokalt
-från sin utvecklingsgren med `mvn install` tills versionen har publicerats.
+TAK-cache 3.1.0 och HSA-cache 1.5.0 behöver finnas tillgängliga i
+Maven-repot vid byggning.
